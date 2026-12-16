@@ -1,0 +1,6 @@
+{
+  "name": "Narasaraopet Engineering College Portal",
+  "description": "Academic portal for Narasaraopet Engineering College featuring department-wise timetables, attendance tracking, exam marks, and certificate storage for students and administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
